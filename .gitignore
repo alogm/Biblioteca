@@ -1,0 +1,10 @@
+# Caché de Python y Pruebas
+__pycache__/
+.pytest_cache/
+
+# Entornos Virtuales (si usas uno en el futuro)
+venv/
+.venv/
+
+# Variables de entorno y secretos (Nunca subir a GitHub)
+.env
